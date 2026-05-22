@@ -1,7 +1,7 @@
-# Bonnie's Study Guide
+# Vani's Study Guide
 
 A friendly, self-contained revision web app for Year 10 **Edexcel IGCSE (9-1), Higher tier** —
-built for Bonnie, who takes Triple (separate) Sciences.
+built for Vani, who takes Triple (separate) Sciences.
 
 ## Subjects & topics
 - **Biology** (4): Fundamentals of Life · Diet & the Digestive System · Plant Biology · Ecology & Environment

@@ -1,5 +1,5 @@
 /* ============================================================
-   Bonnie's Study Guide — app logic
+   Vani's Study Guide — app logic
    Static, no build step. Progress saved in localStorage.
    ============================================================ */
 
