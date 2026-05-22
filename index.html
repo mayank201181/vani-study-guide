@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bonnie's Study Guide — IGCSE</title>
+  <meta name="description" content="A friendly revision guide for Year 10 IGCSE: Biology, Chemistry, Physics and Maths." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Name gate -->
+  <div id="name-gate" class="gate hidden">
+    <div class="gate-card">
+      <div class="gate-spark"></div>
+      <h1>Hello! Welcome to your study guide</h1>
+      <p>This guide is built just for you. Tell me your name so I can save your progress and pick up where you left off each time.</p>
+      <form id="name-form">
+        <input id="name-input" type="text" placeholder="Type your name…" autocomplete="off" maxlength="24" />
+        <button type="submit">Let's go</button>
+      </form>
+      <p class="gate-fine">Your name and progress are saved only on this device, just for you.</p>
+    </div>
+  </div>
+
+  <!-- App -->
+  <div id="app" class="hidden">
+    <header class="topbar">
+      <button class="brand" data-nav="#/home" aria-label="Home">
+        <span class="brand-mark"></span>
+        <span class="brand-text">Study Guide</span>
+      </button>
+      <div class="topbar-right">
+        <div class="overall">
+          <span id="greeting" class="greeting"></span>
+          <div class="mini-progress" title="Your overall progress">
+            <div class="mini-progress-bar"><span id="overall-fill"></span></div>
+            <span id="overall-pct" class="mini-pct">0%</span>
+          </div>
+        </div>
+        <button id="reset-btn" class="ghost-btn" title="Reset everything">Reset</button>
+      </div>
+    </header>
+
+    <main id="view"></main>
+
+    <footer class="footer">
+      <span>Made with care for your IGCSE year • Biology · Chemistry · Physics · Maths</span>
+    </footer>
+  </div>
+
+  <!-- Data -->
+  <script src="data/biology.js"></script>
+  <script src="data/chemistry.js"></script>
+  <script src="data/physics.js"></script>
+  <script src="data/maths.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
